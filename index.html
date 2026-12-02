@@ -68,8 +68,8 @@
 
         <a
           class="btn btn-ghost"
-          href="./Kaviyarasu_T_Resume.pdf"
-          download="Kaviyarasu_T_Resume.pdf"
+          href="./Kaviyarasu_T_Resume_AI_Engineer.pdf"
+          download="Kaviyarasu_T_Resume_AI_Engineer.pdf"
         >
           <span aria-hidden="true">↓</span> Download Resume
         </a>
@@ -117,67 +117,70 @@
       <div class="project-list">
 
         <article class="project reveal">
-          <div class="project-visual project-visual-shop" aria-hidden="true">
-            <div class="shop-mock">
-              <div class="shop-header">
-                <span>Shop API</span>
-                <span class="shop-status">Order placed</span>
+          <div class="project-visual project-visual-spicy" aria-hidden="true">
+            <div class="spicy-mock">
+              <div class="spicy-header">
+                <span>Spicy Garden</span>
+                <span class="spicy-badge">AI kiosk</span>
               </div>
 
-              <div class="shop-flow">
-                <div class="shop-step">
-                  <strong>Catalog</strong>
-                  <span>HTML / CSS / JS</span>
-                </div>
-                <div class="shop-step">
-                  <strong>Spring Boot</strong>
-                  <span>Users · Orders · Items</span>
-                </div>
-                <div class="shop-step">
-                  <strong>AWS notify</strong>
-                  <span>Lambda · SNS · SES</span>
+              <div class="spicy-chat">
+                <p class="spicy-bubble spicy-bubble-user">Spicy chicken under ₹250?</p>
+
+                <div class="spicy-bubble spicy-bubble-bot">
+                  <span class="spicy-source">searchMenu · TF-IDF</span>
+                  <p>Found 3 matches from the live menu:</p>
+                  <div class="spicy-chips">
+                    <span>Pepper Chicken</span>
+                    <span>Chilli Chicken</span>
+                    <span>Chicken 65</span>
+                  </div>
                 </div>
               </div>
 
-              <div class="shop-card">
+              <div class="spicy-card">
                 <div>
-                  <strong>Event-driven confirmation</strong>
-                  <span>Owner email + customer receipt</span>
+                  <strong>Add to cart?</strong>
+                  <span>Awaiting customer confirmation</span>
                 </div>
-                <em>8 svc</em>
+                <em>Groq</em>
               </div>
             </div>
           </div>
 
           <div class="project-copy">
-            <p class="project-tag">Featured / Full stack · AWS</p>
-            <h3>E-Commerce Website</h3>
+            <p class="project-tag">Featured / Full stack · AI chatbot</p>
+            <h3>Spicy Garden</h3>
 
             <p>
-              An e-commerce site with a Spring Boot REST backend
-              (users, orders, and order items) and a plain HTML/CSS/JavaScript
-              frontend for catalog, cart, and checkout — deployed across AWS.
+              A MERN restaurant kiosk and admin platform with a hybrid AI
+              chatbot that blends intent routing, MongoDB queries, TF-IDF
+              retrieval (RAG), and Groq LLM tool calling for menu discovery
+              and confirmed cart actions.
             </p>
 
             <ul class="feature-list">
-              <li>Backend on EC2 with Elastic IP; private MySQL on RDS secured by security groups</li>
-              <li>Event-driven order notifications via API Gateway, Lambda (Node.js), SNS, and SES</li>
-              <li>Owner email alert and customer confirmation on every new order</li>
-              <li>IAM roles, CORS, and security group rules; networking and access debugging</li>
-              <li>Eight AWS services: EC2, RDS, Lambda, API Gateway, SNS, SES, IAM, CloudFront</li>
+              <li>Customer kiosk: dine-in or takeaway, customisable items, server-side cart, checkout, online or counter payment, receipts, and order tracking</li>
+              <li>Hybrid chatbot: rules and direct MongoDB answers for routine queries, with Groq <em>llama-3.3-70b</em> tool calling reserved for open-ended requests</li>
+              <li>Grounded RAG over the live menu using in-memory TF-IDF vectors and cosine similarity, persisted menu vectors, and MongoDB text-search fallback (no ChromaDB)</li>
+              <li>Read and write tools — searchMenu, getMenuItem, viewCart, addToCart, removeFromCart, updateCartQuantity, startCheckout — with staged actions that require explicit confirmation</li>
+              <li>Safety and reliability: input guards, argument and output validation, quota reservation, circuit breaker, and deterministic fallbacks</li>
+              <li>Admin: dashboard, menu and category management, orders, kitchen, payments, reporting, and AI metrics</li>
             </ul>
 
             <ul class="tech-row">
-              <li>Java 17</li>
-              <li>Spring Boot</li>
-              <li>MySQL</li>
-              <li>HTML5</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-              <li>EC2</li>
-              <li>RDS</li>
-              <li>Lambda</li>
-              <li>SNS / SES</li>
+              <li>React 18</li>
+              <li>Vite</li>
+              <li>Tailwind</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>Mongoose</li>
+              <li>Groq</li>
+              <li>RAG / TF-IDF</li>
+              <li>JWT</li>
+              <li>Razorpay</li>
+              <li>Vitest</li>
             </ul>
           </div>
         </article>
@@ -251,32 +254,37 @@
       <div class="skill-grid">
         <div class="skill-block reveal">
           <h3>Languages</h3>
-          <p>Java (17), Python</p>
+          <p>Java (17), Python, C++, JavaScript</p>
         </div>
 
         <div class="skill-block reveal">
           <h3>Frontend</h3>
-          <p>HTML5, CSS3, JavaScript</p>
+          <p>HTML5, CSS3, JavaScript, React.js, Tailwind CSS</p>
         </div>
 
         <div class="skill-block reveal">
           <h3>Backend</h3>
-          <p>Spring Boot</p>
+          <p>Node.js, Express.js, Spring Boot, PHP</p>
         </div>
 
         <div class="skill-block reveal">
           <h3>Databases</h3>
-          <p>MySQL, MongoDB</p>
+          <p>MongoDB, SQL (MySQL)</p>
+        </div>
+
+        <div class="skill-block reveal">
+          <h3>AI / LLM</h3>
+          <p>RAG (TF-IDF, cosine similarity), LLM tool calling, Groq API</p>
+        </div>
+
+        <div class="skill-block reveal">
+          <h3>Tools &amp; Technologies</h3>
+          <p>Git, GitHub, REST API development, Socket.IO, JWT, Razorpay, Vitest</p>
         </div>
 
         <div class="skill-block reveal">
           <h3>Cloud</h3>
           <p>AWS EC2, RDS, Lambda, API Gateway, SNS, SES, IAM, S3, CloudFront</p>
-        </div>
-
-        <div class="skill-block reveal">
-          <h3>Tools &amp; Technologies</h3>
-          <p>Git, GitHub, REST API development, Postman</p>
         </div>
 
         <div class="skill-block reveal">
